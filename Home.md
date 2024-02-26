@@ -1,1 +1,1 @@
-Welcome to the portfolio wiki!
+wiki のメニューから辿ってください
