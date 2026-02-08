@@ -1,3 +1,3 @@
 # Readme
 
-- 起動コマンド：
+- 起動コマンド：npm run dev
