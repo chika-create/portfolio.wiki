@@ -12,7 +12,7 @@ git clone git@github.com:chika-create/portfolio.git
 ### 2. npm install
 
 ```bash
-npm install
+yarn install
 ```
 
 
